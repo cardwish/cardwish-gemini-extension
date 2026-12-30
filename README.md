@@ -13,7 +13,7 @@ eBay, Catawiki, MySlabs, Goldin, Fanatics and Alt.
 
 ```bash
 export CARDWISH_API_KEY=cw_live_...   # add to your shell profile
-gemini extensions install https://github.com/tiberiu-sevio/cardwish-gemini-extension
+gemini extensions install https://github.com/cardwish/cardwish-gemini-extension
 ```
 
 3. Ask away:
