@@ -28,7 +28,7 @@ Gemini CLI can also connect with OAuth instead of a key, skip the extension
 and add the server directly, then authenticate with `/mcp auth cardwish`:
 
 ```bash
-gemini mcp add --transport http cardwish https://mcp.cardwish.com/
+gemini mcp add --transport http cardwish https://mcp.cardwish.com/mcp
 ```
 
 ## What you get
