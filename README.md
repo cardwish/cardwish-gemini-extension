@@ -6,9 +6,9 @@ eBay, Catawiki, MySlabs, Goldin, Fanatics and Alt.
 
 ## Install
 
-1. Get a free API key at [cardwish.cc](https://cardwish.cc), the free plan
+1. Get a free API key at [cardwish.com](https://cardwish.com), the free plan
    includes 10,000 requests a month, no card needed. Keys live in your
-   [developer portal](https://my.cardwish.cc/keys/).
+   [developer portal](https://my.cardwish.com/keys/).
 2. Export it and install the extension:
 
 ```bash
@@ -28,14 +28,14 @@ Gemini CLI can also connect with OAuth instead of a key, skip the extension
 and add the server directly, then authenticate with `/mcp auth cardwish`:
 
 ```bash
-gemini mcp add --transport http cardwish https://mcp.cardwish.cc/
+gemini mcp add --transport http cardwish https://mcp.cardwish.com/
 ```
 
 ## What you get
 
 `search_cards`, `get_card`, `get_market_stats`, `get_price_history`,
 `list_listings`, `create_alert`, `list_alerts`, `test_alert`, `delete_alert`
-and `get_usage`, the same data as the [REST API](https://api.cardwish.cc/docs),
+and `get_usage`, the same data as the [REST API](https://api.cardwish.com/docs),
 shaped for conversation. The bundled GEMINI.md context teaches Gemini the
 house rules: resolve the card id first, never mix currencies, caveat small
 samples.
@@ -43,4 +43,4 @@ samples.
 ## Other clients
 
 Claude, ChatGPT, Cursor and plain MCP setups are covered at
-[cardwish.cc/connect](https://cardwish.cc/connect/).
+[cardwish.com/connect](https://cardwish.com/connect/).

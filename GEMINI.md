@@ -29,4 +29,4 @@ marketplace data, never estimates.
 - Caveat small samples: one sale in 90 days is an anecdote, not a market
   price.
 - A 429 means the monthly quota is used up, point the user at
-  https://my.cardwish.cc/usage/ instead of retrying.
+  https://my.cardwish.com/usage/ instead of retrying.
